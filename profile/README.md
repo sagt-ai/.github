@@ -2,7 +2,7 @@
 
 **Swedish speech-to-text that runs on your own machine.**
 
-Sagt.ai is a Windows app that transcribes Swedish meetings using
+Sagt.ai is a Windows and macOS app that transcribes Swedish meetings using
 [KB-Whisper](https://huggingface.co/KBLab/kb-whisper-small), the speech model
 trained by KBLab at the National Library of Sweden on 50 000+ hours of Swedish
 speech.
@@ -22,7 +22,7 @@ in a room, a recording being played back.
 
 | | |
 |---|---|
-| [**sagt-desktop**](https://github.com/sagt-ai/sagt-desktop) | The Windows client. MIT licensed. |
+| [**sagt-desktop**](https://github.com/sagt-ai/sagt-desktop) | The desktop client for Windows and macOS. MIT licensed. |
 
 The desktop source is public so the privacy claims can be read rather than taken
 on trust — if we say audio stays on your machine, you can check.
@@ -38,9 +38,10 @@ on trust — if we say audio stays on your machine, you can check.
 
 ## Known limitations
 
-Windows only. The interface is in Swedish. Local transcription is Swedish only —
-the paid tier routes other languages to the cloud. Transcripts are copied to the
-clipboard; there is no file export yet.
+Windows and macOS on Apple Silicon — no Intel Mac build, no Linux build. The
+interface is in Swedish. Local transcription is Swedish only — the paid tier routes
+other languages to the cloud. Transcripts are copied to the clipboard; there is no
+file export yet.
 
 ---
 
