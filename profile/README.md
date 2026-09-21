@@ -30,6 +30,8 @@ on trust — if we say audio stays on your machine, you can check.
 ## Links
 
 - **[sagt.ai](https://sagt.ai)** — product, pricing, downloads
+- **[Try it on Hugging Face](https://huggingface.co/spaces/sagt-ai/kb-whisper-demo)** —
+  transcribe a Swedish clip with KB-Whisper in the browser
 - **[Data processing agreement](https://sagt.ai/personuppgiftsbitradesavtal)** and
   **[subprocessor list](https://sagt.ai/underbitraden)** — published, dated, with
   30 days' notice on changes
