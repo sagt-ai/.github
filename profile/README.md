@@ -44,7 +44,6 @@ Windows and macOS on Apple Silicon — no Intel Mac build, no Linux build.
 The interface is in Swedish.
 Local transcription is Swedish only — the paid tier routes other languages to the cloud.
 Export to Word, Markdown and plain text is part of Pro; free users copy transcripts to the clipboard.
-There is no PDF export.
 
 ---
 
