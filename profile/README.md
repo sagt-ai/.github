@@ -40,10 +40,11 @@ on trust — if we say audio stays on your machine, you can check.
 
 ## Known limitations
 
-Windows and macOS on Apple Silicon — no Intel Mac build, no Linux build. The
-interface is in Swedish. Local transcription is Swedish only — the paid tier routes
-other languages to the cloud. Transcripts are copied to the clipboard; there is no
-file export yet.
+Windows and macOS on Apple Silicon — no Intel Mac build, no Linux build.
+The interface is in Swedish.
+Local transcription is Swedish only — the paid tier routes other languages to the cloud.
+Export to Word, Markdown and plain text is part of Pro; free users copy transcripts to the clipboard.
+There is no PDF export.
 
 ---
 
