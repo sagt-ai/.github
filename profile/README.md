@@ -43,7 +43,7 @@ on trust — if we say audio stays on your machine, you can check.
 Windows and macOS on Apple Silicon — no Intel Mac build, no Linux build.
 The interface is in Swedish.
 Local transcription is Swedish only — the paid tier routes other languages to the cloud.
-Export to Word, Markdown and plain text is part of Pro; free users copy transcripts to the clipboard.
+Export to Word, Markdown, plain text and PDF needs an account: 10 exports a month on a free account, unlimited on Pro.
 
 ---
 
